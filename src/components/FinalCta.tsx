@@ -7,7 +7,7 @@ export function FinalCta() {
       <div className="cta">
         <div className="cta__text">
           <div className="cta__eyebrow">LET'S TALK</div>
-          <div className="cta__title">You drive the business. We keep you in the race.</div>
+          <div className="cta__title">You build the business. We handle the busywork.</div>
           <div className="cta__contact">Paul Raja Singh A &nbsp;·&nbsp; {PHONE_DISPLAY} &nbsp;·&nbsp; {EMAIL}</div>
         </div>
         <div className="cta__actions">

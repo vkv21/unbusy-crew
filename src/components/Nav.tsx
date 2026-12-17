@@ -5,7 +5,7 @@ import { LogoMark } from './Logo'
 export function Nav() {
   return (
     <header className="container nav">
-      <a href="#top" className="nav__brand"><LogoMark />PitCrew</a>
+      <a href="#top" className="nav__brand"><LogoMark />unbusy</a>
       <nav className="nav__links" aria-label="Primary">
         <a href="#pains">Where you're stuck</a>
         <a href="#services">Services</a>

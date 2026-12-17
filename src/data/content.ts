@@ -44,13 +44,13 @@ export const services = [
 ]
 
 export const stats = [
-  { value: '3×', label: "growth for a business PitCrew's founder helped. [Short case study link]" },
+  { value: '3×', label: "growth for a business unbusy's founder helped. [Short case study link]" },
   { value: '[N]', label: 'businesses supported' },
   { value: '[N]', label: 'invoices chased and filings handled' },
 ]
 
 export const steps = [
-  { title: "Tell us where you're stuck", body: 'A free call or a WhatsApp message. No forms, no jargon.' },
-  { title: 'Get a clear plan', body: 'What needs doing, by when, and who on the crew is handling it.' },
-  { title: 'We keep you in the race', body: 'Filings, reminders and follow-ups run in the background while you focus on customers.' },
+  { title: "Tell us what's eating your time", body: 'A free call or a WhatsApp message. No forms, no jargon.' },
+  { title: 'Get a clear plan', body: 'What needs doing, by when, and who is handling it.' },
+  { title: 'We take it off your plate', body: 'Filings, reminders and follow-ups run in the background while you get your time back.' },
 ]

@@ -6,10 +6,10 @@ import { Section } from './Section'
 export function PainCarousel({ autoplay = true }: { autoplay?: boolean }) {
   const { active, select } = useAutoAdvance(pains.length, autoplay)
   const cur = pains[active]
-  const link = `${WA_URL}?text=${encodeURIComponent(`Hi Paul, ${cur.title} Can PitCrew help?`)}`
+  const link = `${WA_URL}?text=${encodeURIComponent(`Hi Paul, ${cur.title} Can unbusy help?`)}`
 
   return (
-    <Section id="pains" eyebrow="Sound familiar?" title="Where are you stuck right now?" intro="Pick the one that sounds most like you and see how PitCrew takes it off your plate.">
+    <Section id="pains" eyebrow="Sound familiar?" title="Where are you stuck right now?" intro="Pick the one that sounds most like you and see how unbusy takes it off your plate.">
       <div className="row row--16">
         {pains.map((p, i) => (
           <button key={p.title} type="button" aria-pressed={i === active} onClick={() => select(i)} className={`pain ${i === active ? 'pain--on' : ''}`}>
@@ -24,7 +24,7 @@ export function PainCarousel({ autoplay = true }: { autoplay?: boolean }) {
       </div>
       <div className="panel" aria-live="polite">
         <div className="panel__intro">
-          <div className="eyebrow eyebrow--sm">How PitCrew helps</div>
+          <div className="eyebrow eyebrow--sm">How unbusy helps</div>
           <h3 className="panel__title">{cur.title.replace(/\.$/, '')}</h3>
           <p className="panel__lead">{cur.lead}</p>
           <Button href={link} className="panel__cta">Talk to Paul about this</Button>

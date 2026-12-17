@@ -3,7 +3,7 @@ import { Section } from './Section'
 
 export function Services() {
   return (
-    <Section id="services" eyebrow="Everything in one crew" title="Five services. One back office.">
+    <Section id="services" eyebrow="Everything in one place" title="Five services. One back office.">
       <div className="row row--20">
         {services.map((s, i) => (
           <div key={s.title} className="card card--service">
