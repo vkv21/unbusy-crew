@@ -1,0 +1,24 @@
+:root {
+  --bg: #0f1b33;
+  --card: #16264a;
+  --border: #243558;
+  --border-ghost: #3a4a6e;
+  --amber: #f0b23f;
+  --amber-hover: #ffc95c;
+  --amber-link-hover: #ffd27a;
+  --text: #fff;
+  --muted: #b4bfd6;
+  --list: #dce3f2;
+  --footer: #9aa7c2;
+  --navlink: #c9d3e8;
+  --font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); }
+a { color: var(--amber); text-decoration: none; }
+a:hover { color: var(--amber-link-hover); }
+button { font-family: inherit; cursor: pointer; }
+h1, h2, h3, p { margin: 0; }
